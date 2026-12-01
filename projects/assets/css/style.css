@@ -272,7 +272,21 @@ nav a.active {
   }
 }
 
-/* Keep these cards full width even if the resume stylesheet is also loaded */
-.stack .work-card {
+}
+.stack {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 0 24px 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.work-card {
+  display: flex;
+  align-items: center;
   width: 100%;
+  padding: 28px 30px;
+  border-radius: 28px;
+  border: 1px solid rgba(247, 235, 238, 0.28);
 }
